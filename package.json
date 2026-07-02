@@ -1,0 +1,13 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.4.1",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
+  }
+}
